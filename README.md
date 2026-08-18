@@ -1,6 +1,6 @@
 # ReviewSphere
 
-ReviewSphere is a full-stack, role-based store rating platform built for the Roxiler Systems Full Stack Intern coding challenge. A single authenticated login system serves three roles — Normal User, Store Owner, and System Administrator — each with a distinct set of permissions and views.
+ReviewSphere is a full-stack, role-based store rating platform built for the Roxiler Systems Full Stack Trainee coding challenge. A single authenticated login system serves three roles — Normal User, Store Owner, and System Administrator — each with a distinct set of permissions and views.
 
 **Live Demo**
 - Frontend: https://happy-love-production-fa49.up.railway.app/
@@ -281,4 +281,4 @@ npm run start       # next start
 
 ## License
 
-Submitted as part of the Roxiler Systems Full Stack Intern application process.
+Submitted as part of the Roxiler Systems Full Stack Trainee application process.
